@@ -1,0 +1,4 @@
+# no-transform: Cloudflare then injects nothing into these pages (no analytics beacon; the site says there is no tracking).
+# The rest of the line is what Pages sends by default.
+/*
+  Cache-Control: public, max-age=0, must-revalidate, no-transform

@@ -1,5 +1,5 @@
 // After a publish: every address in the sitemap must answer 200 with the same bytes as the file in the folder.
-// The bytes are compared because this site answers an unknown address with the home page and 200.
+// The bytes are compared because a 200 alone does not say which page was served.
 //
 //   node scripts/publish-check.mjs live https://purser.ingleby.com
 import { readFileSync } from 'node:fs';

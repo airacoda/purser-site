@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://purser.ingleby.com/sitemap.xml
